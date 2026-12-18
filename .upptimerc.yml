@@ -11,8 +11,6 @@ sites:
   - name: Portal de empresas
     url: https://recruiter.jxbs.ai
     icon: https://raw.githubusercontent.com/jxbs-ai/status/master/assets/jxbs-icon.png
-  - name: Prueba
-    url: https://status.jxbs.ai/prueba-caida-eng-5436
 
 skipDescriptionUpdate: true
 skipTopicsUpdate: true
