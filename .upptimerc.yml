@@ -1,31 +1,69 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+owner: jxbs-ai
+repo: status
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Bolsa de empleo
+    url: https://applicant.jxbs.ai
+  - name: Panel de la universidad
+    url: https://dashboard.jxbs.ai
+  - name: Portal de empresas
+    url: https://recruiter.jxbs.ai
+
+skipDescriptionUpdate: true
+skipTopicsUpdate: true
+skipHomepageUpdate: true
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.jxbs.ai
+  logoUrl: https://raw.githubusercontent.com/jxbs-ai/status/master/assets/jxbs-icon.png
+  name: Estado de JXBS
+  introTitle: "**Estado de JXBS**"
+  introMessage: Disponibilidad de la bolsa de empleo, el panel de la universidad y el portal de empresas. Se revisa cada 5 minutos.
   navbar:
-    - title: Status
+    - title: Estado
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
 
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+i18n:
+  locale: es-EC
+  activeIncidents: Incidentes activos
+  allSystemsOperational: Todo está funcionando
+  incidentReport: "Reporte del incidente #$NUMBER →"
+  activeIncidentSummary: Abierto el $DATE con $POSTS actualizaciones
+  incidentTitle: Detalles del incidente $NUMBER
+  incidentDetails: Detalles del incidente
+  incidentFixed: Resuelto
+  incidentOngoing: En curso
+  incidentOpenedAt: Abierto el
+  incidentClosedAt: Cerrado el
+  incidentViewOnGitHub: Ver en GitHub
+  incidentCommentSummary: Publicado el $DATE por $AUTHOR
+  incidentBack: ← Volver a todos los incidentes
+  pastIncidents: Incidentes pasados
+  pastIncidentsResolved: Resuelto en $MINUTES minutos con $POSTS actualizaciones
+  liveStatus: Estado en vivo
+  overallUptime: "Disponibilidad: $UPTIME"
+  overallUptimeTitle: Disponibilidad
+  averageResponseTime: "Tiempo de respuesta promedio: $TIMEms"
+  averageResponseTimeTitle: Respuesta promedio
+  sevelDayResponseTime: Tiempo de respuesta, 7 días
+  responseTimeMs: Tiempo de respuesta (ms)
+  up: Funcionando
+  down: Caído
+  degraded: Lento
+  loading: Cargando
+  footer: Página de estado de JXBS
+  errorTitle: Ocurrió un error
+  errorIntro: No pudimos cargar el estado más reciente.
+  errorText: Intenta de nuevo en unos momentos.
+  errorHome: Ir al inicio
+  pastScheduledMaintenance: Mantenimientos pasados
+  scheduledMaintenance: Mantenimiento programado
+  scheduledMaintenanceSummaryStarted: Empezó el $DATE, dura $DURATION minutos
+  scheduledMaintenanceSummaryStarts: Empieza el $DATE, dura $DURATION minutos
+  startedAt: Empezó el
+  startsAt: Empieza el
+  duration: Duración
+  durationMin: $DURATION minutos
+  incidentCompleted: Completado
+  incidentScheduled: Programado
+  durationAll: todo
