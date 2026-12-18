@@ -4,10 +4,13 @@ repo: status
 sites:
   - name: Bolsa de empleo
     url: https://applicant.jxbs.ai
+    icon: https://raw.githubusercontent.com/jxbs-ai/status/master/assets/jxbs-icon.png
   - name: Panel de la universidad
     url: https://dashboard.jxbs.ai
+    icon: https://raw.githubusercontent.com/jxbs-ai/status/master/assets/jxbs-icon.png
   - name: Portal de empresas
     url: https://recruiter.jxbs.ai
+    icon: https://raw.githubusercontent.com/jxbs-ai/status/master/assets/jxbs-icon.png
 
 skipDescriptionUpdate: true
 skipTopicsUpdate: true
@@ -16,6 +19,8 @@ skipHomepageUpdate: true
 status-website:
   cname: status.jxbs.ai
   logoUrl: https://raw.githubusercontent.com/jxbs-ai/status/master/assets/jxbs-icon.png
+  favicon: https://raw.githubusercontent.com/jxbs-ai/status/master/assets/jxbs-icon.png
+  faviconSvg: https://raw.githubusercontent.com/jxbs-ai/status/master/assets/jxbs-icon.png
   name: Estado de JXBS
   introTitle: "**Estado de JXBS**"
   introMessage: Disponibilidad de la bolsa de empleo, el panel de la universidad y el portal de empresas. Se revisa cada 5 minutos.
